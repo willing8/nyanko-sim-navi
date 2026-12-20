@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sim.nekoratesla.com/assets/sitemap.xml
+Sitemap: https://sim.nekoratesla.com/sitemap.xml
